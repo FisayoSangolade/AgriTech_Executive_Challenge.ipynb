@@ -33,7 +33,7 @@ Every task in the notebook has the working code followed by a plain-English writ
 ## How to Run
 
 ```bash
-git clone https://github.com/<your-username>/nigeria-agritech-yield-and-subsidy-analysis.git
+git clone https://github.com/<FisayoSangolade>/nigeria-agritech-yield-and-subsidy-analysis.git
 cd nigeria-agritech-yield-and-subsidy-analysis
 pip install -r requirements.txt
 jupyter notebook AgriTech_Executive_Challenge.ipynb
